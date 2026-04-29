@@ -1,0 +1,3 @@
+C:/Users/fukud/OneDrive/Desktop/OwO/RecursionLabStarter-main/cmake-build-debug/CMakeFiles/RecursionLabStarter.dir
+C:/Users/fukud/OneDrive/Desktop/OwO/RecursionLabStarter-main/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/fukud/OneDrive/Desktop/OwO/RecursionLabStarter-main/cmake-build-debug/CMakeFiles/rebuild_cache.dir
